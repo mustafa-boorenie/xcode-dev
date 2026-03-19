@@ -1,0 +1,27 @@
+{
+  "name": "xcode-dev",
+  "version": "0.1.0",
+  "description": "Comprehensive Xcode development companion for Claude Code — Swift, SwiftUI, React Native, Expo, CI/CD, App Store submission, and intelligent build failure diagnosis",
+  "author": {
+    "name": "Mustafa Boorenie",
+    "email": "drmustafa@bdqholdings.com"
+  },
+  "repository": "https://github.com/mustafaboorenie/xcode-dev",
+  "license": "MIT",
+  "keywords": [
+    "xcode",
+    "swift",
+    "swiftui",
+    "react-native",
+    "expo",
+    "ios",
+    "build",
+    "ci-cd",
+    "app-store",
+    "simulator",
+    "code-signing",
+    "revenuecat",
+    "posthog",
+    "fastlane"
+  ]
+}

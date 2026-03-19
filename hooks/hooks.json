@@ -1,0 +1,13 @@
+{
+  "PostToolUse": [
+    {
+      "matcher": "Bash",
+      "hooks": [
+        {
+          "type": "prompt",
+          "prompt": "Check if the Bash command output contains Xcode build errors, xcodebuild failures, EAS Build errors, CocoaPods failures, Metro bundler crashes, Swift compilation errors, linker errors, code signing errors, or simulator launch failures. If ANY of these are detected:\n\n1. Identify the specific error type and root cause\n2. Cross-reference with your build-failure-patterns skill knowledge\n3. Suggest a concrete fix\n4. If the fix requires editing files, proceed with the fix automatically UNLESS the change impacts >10% of the codebase or touches critical components (app entry points, navigation, auth, payment) — in that case, explain the fix and ask the user before proceeding\n\nIf no build/Xcode errors are detected, respond with just: NONE"
+        }
+      ]
+    }
+  ]
+}
